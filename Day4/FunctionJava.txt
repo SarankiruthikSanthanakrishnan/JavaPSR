@@ -1,0 +1,75 @@
+identifier (static/not-static)
+
+void
+String
+char
+boolean
+int
+double
+float
+array[]
+
+1.Static Method
+
+class name{
+public static void main(type name){
+
+    sysout(name);
+}
+}
+
+class name{
+public static String main(type name){
+
+    return name;
+}
+}
+
+
+2.Not Static Method
+
+class name{
+public void main(type name){
+
+    sysout(name);
+}
+}
+
+class name{
+public String main(String name){
+    return name;
+}
+}
+
+
+Access the function
+
+name.main("abinesh");  // static Method
+
+name n = new name() ;
+n.main("saran");     //not static Method
+
+
+
+
+
+double -> float
+long -> int -> short -> byte
+
+int a = (int) source (int < )
+short a = (short) source (short <)
+
+
+int b = -127
+
+
+double c = Integer.parseDouble(source);
+
+
+for(int i = 2;i<5;i++){
+    if(i==4){
+        continue;
+    }
+    sysout(i);
+}
+

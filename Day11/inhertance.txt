@@ -1,0 +1,63 @@
+Inheritance in Java
+Main Description:
+
+Inheritance is an OOP concept where one class acquires the properties and methods of another class using the extends keyword. It promotes code reusability and reduces code duplication.
+
+Types of Inheritance
+
+1. Single Inheritance
+
+Description: A child class inherits the properties and methods from only one parent class.
+
+Example: One Parent → One Child
+class Animal { }
+
+class Dog extends Animal { }
+
+
+2. Multilevel Inheritance
+
+Description: A class inherits from another child class, forming a chain of inheritance across multiple levels.
+
+Example: Grandparent → Parent → Child
+class Animal { }
+
+class Dog extends Animal { }
+
+class Puppy extends Dog { }
+
+
+3. Hierarchical Inheritance
+
+Description: Multiple child classes inherit properties and methods from a single parent class.
+
+Example: One Parent → Multiple Children
+class Bank { }
+
+class GPay extends Bank { }
+
+class DebitCard extends Bank { }
+
+
+4. Multiple Inheritance
+
+Description: A single child class inherits features from more than one parent class. Java does not support multiple inheritance using classes, but it supports it through interfaces.
+
+Example: Multiple Parents → One Child
+interface Bank { }
+
+interface Payment { }
+
+class GPay implements Bank, Payment { }
+
+
+5. Hybrid Inheritance
+
+Description: Hybrid inheritance is a combination of two or more types of inheritance. Java does not support hybrid inheritance directly through classes, but it can be achieved using interfaces.
+interface Bank { }
+
+class Account implements Bank { }
+
+interface Payment { }
+
+class GPay extends Account implements Payment { }
